@@ -3,10 +3,7 @@
 # FAQ
 
 ### What is Alter?
-An all-in-one Android modding and reverse-engineering toolkit: a regex manager,
-a Smali in Regex converter, a Smali alert-dialog generator, DEX dumping with and
-without root, an il2cpp dumper, and one-tap injection of the il2cpp and dex
-dumper libraries.
+Alter includes a regex manager, Smali in Regex, Dialog Studio, tools for converting and comparing text, DEX and IL2CPP dumpers and dumper injection.
 
 ### Does it require root?
 No. Everything works on non-rooted devices except **Root dump DEX**, which needs
@@ -26,8 +23,7 @@ You can use it in personal and commercial projects; attribution is required only
 when you redistribute generated content as part of a library or template pack.
 
 ### In what format are regex backups saved?
-A `.zip` archive with an index file (`folders_meta.json`) and one `JSON` file per
-folder. Import merges the backup into your collection and never deletes anything. Full details are in
+A full `.zip` backup includes card history and test examples. Use `.alterpack` to share a single collection. See
 [features/regex-manager.md](features/regex-manager.md).
 
 ### What does the "Secret cryptKey" field in the dialog builder do?

@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Alter — инструменты для анализа APK на Android</title>
-  <meta name="description" content="Инструменты Alter для Android. Дамп DEX без root и с root, дампер IL2CPP, внедрение нативных дамперов, менеджер регулярных выражений и Smali in Regex.">
+  <meta name="description" content="Инструменты Alter для Android. Дамперы DEX и IL2CPP, проверка регулярных выражений, Студия диалогов, конвертер и сравнение текста.">
   <meta name="theme-color" content="#08080c">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/icon-192.png">
   <link rel="canonical" href="https://vanth34.github.io/Alter/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Alter — Android toolkit">
-  <meta property="og:description" content="DEX dumpers, IL2CPP Dumper, native dumper injection, Regex Manager and Smali in Regex on Android.">
+  <meta property="og:description" content="DEX and IL2CPP dumpers, Regex Lab, Dialog Studio and text tools for Android.">
   <meta property="og:image" content="https://vanth34.github.io/Alter/assets/og.jpg">
   <meta property="og:url" content="https://vanth34.github.io/Alter/">
   <meta name="twitter:card" content="summary_large_image">
@@ -104,7 +104,7 @@
   <main id="content">
     <section class="act" id="opening" aria-labelledby="title">
       <div class="stage intro">
-        <a href="https://github.com/vanth34/Alter/releases/latest" class="release" target="_blank" rel="noopener"><span class="live"></span><span class="version">v2026.11.02</span><span class="release-name">Azoth</span><svg aria-hidden="true" class="i"><use href="#i-external"></use></svg></a>
+        <a href="https://github.com/vanth34/Alter/releases/latest" class="release" target="_blank" rel="noopener"><span class="live"></span><span class="version">v2026.12.31</span><span class="release-name"></span><svg aria-hidden="true" class="i"><use href="#i-external"></use></svg></a>
         <h1 id="title" aria-label="Alter"><span aria-hidden="true" style="--order:0">A</span><span aria-hidden="true" style="--order:1">l</span><span aria-hidden="true" style="--order:2">t</span><span aria-hidden="true" style="--order:3">e</span><span aria-hidden="true" style="--order:4">r</span></h1>
         <p data-copy="hero.tagline">Современный набор инструментов для модификации APK и реверс-инжиниринга</p>
         <button type="button" id="play"><span class="play-icon"><svg aria-hidden="true" class="i"><use href="#i-play"></use></svg></span><span data-t="play">Смотреть тур</span><small>0:46</small></button>
@@ -188,6 +188,7 @@
           <p class="prose" data-copy="il2cpp.p">Получайте <code>dump.cs</code> из Unity-игр с классами, полями, смещениями и адресами методов.</p>
           <ul class="points">
             <li data-copy="il2cpp.l1"><b>Статический режим:</b> читает <code>libil2cpp.so</code> и <code>global-metadata.dat</code> из установленной игры или файла <code>.apk</code>, <code>.apks</code>, <code>.xapk</code>, <code>.apkm</code>. Игру запускать не нужно.</li>
+            <li data-copy="il2cpp.l3"><b>Unity 6:</b> метаданные v38, v39 и v104–v108. Поддержка v33, v35, v110 и v111 экспериментальная.</li>
             <li data-copy="il2cpp.l2"><b>Скрипты для дизассемблеров:</b> рядом с <code>dump.cs</code> сохраняются готовые скрипты для IDA Pro, Ghidra и других популярных дизассемблеров.</li>
           </ul>
           <a class="read" href="https://github.com/vanth34/Alter/blob/main/docs/ru/features/dumpers.md#дампер-il2cpp" data-en="https://github.com/vanth34/Alter/blob/main/docs/features/dumpers.md#il2cpp-dumper" target="_blank" rel="noopener"><span data-copy="more">Подробнее</span><svg aria-hidden="true" class="i"><use href="#i-external"></use></svg></a>
@@ -230,9 +231,9 @@
           <h2 id="regex-heading"><span data-copy="regex.h">Менеджер регулярных выражений</span></h2>
           <p class="prose" data-copy="regex.p">Организованная библиотека с поиском для регулярных выражений, которыми вы пользуетесь при моддинге.</p>
           <ul class="points">
-            <li data-copy="regex.l1"><b>Свои паттерны</b> в именованных папках под задачи.</li>
-            <li data-copy="regex.l2"><b>Подсветка синтаксиса:</b> ошибки видны сразу.</li>
-            <li data-copy="regex.l3"><b>Бэкап и импорт</b> в <code>.zip</code> с <code>JSON</code>-файлами. Импорт ничего не удаляет, а только добавляет.</li>
+            <li data-copy="regex.l1"><b>Проверка выражения</b> на примерах. Для каждой карточки хранится до 30 предыдущих версий.</li>
+            <li data-copy="regex.l2"><b>Меню карточки</b> позволяет создать копию. Карточки можно переставлять и переносить между папками.</li>
+            <li data-copy="regex.l3"><b>Обмен коллекциями</b> в формате <code>.alterpack</code> с выборочным импортом и распознаванием дубликатов.</li>
           </ul>
           <a class="read" href="https://github.com/vanth34/Alter/blob/main/docs/ru/features/regex-manager.md" data-en="https://github.com/vanth34/Alter/blob/main/docs/features/regex-manager.md" target="_blank" rel="noopener"><span data-copy="more">Подробнее</span><svg aria-hidden="true" class="i"><use href="#i-external"></use></svg></a>
         </div>
@@ -252,9 +253,12 @@
           <p class="prose" data-copy="s2r.p">Вставьте фрагмент smali и получите готовую регулярку, которая найдёт его и после пересборки приложения.</p>
           <a href="#bench" class="read"><span data-copy="s2r.try">Попробовать прямо здесь</span><svg aria-hidden="true" class="i"><use href="#i-right"></use></svg></a>
           <div class="minor">
-            <h3 data-copy="dlg.h">Генератор Alert-диалогов</h3>
-            <p class="prose" data-copy="dlg.p">Генерируйте готовый <b>Smali</b>-код alert-диалогов прямо из формы. Выберите стиль, посмотрите превью, и Alter соберёт <code>classes.dex</code> и строку вызова для вашего проекта.</p>
-            <div class="modes">Rounded <i></i> Material 3 <i></i> iOS</div>
+            <h3 data-copy="dlg.h">Студия диалогов</h3>
+            <p class="prose" data-copy="dlg.p">Выберите один из пяти редакторов в галерее стилей и посмотрите превью. Alter соберёт <code>classes.dex</code> и строку вызова для вашего проекта.</p>
+          </div>
+          <div class="minor">
+            <h3 data-copy="text.h">Инструменты для текста</h3>
+            <p class="prose" data-copy="text.p">«Конвертер текста» работает с HEX, Base64, Unicode и URL. «Сравнение текстов» выделяет изменения в строках.</p>
           </div>
         </div>
         <div class="portrait">
@@ -303,7 +307,7 @@
           <p class="eyebrow" data-copy="screens.eyebrow">Экраны</p>
           <h2 id="gallery-heading"><span data-copy="screens.h">Один минималистичный интерфейс на Material 3</span></h2>
           <div class="look">
-            <ul><li data-copy="look.l1">Material 3 и динамические цвета Monet, светлая и тёмная темы.</li><li data-copy="look.l2">Плавающая панель с эффектом Liquid Glass, качество которого подстраивается под устройство.</li><li data-copy="look.l3">Интерфейс переведён на многие языки.</li><li data-copy="look.l4">Встроенная проверка обновлений.</li></ul>
+            <ul><li data-copy="look.l1">Material 3 и динамические цвета Monet, светлая и тёмная темы.</li><li data-copy="look.l2">Плавающая панель с эффектом Liquid Glass, качество которого подстраивается под устройство.</li><li data-copy="look.l3">Меняйте порядок и видимость инструментов на главной. Подписи нижней панели можно скрыть.</li><li data-copy="look.l4">Встроенная проверка обновлений.</li></ul>
           </div>
           <div class="choices" role="group" data-label="screens" aria-label="Интерфейс">
             <button type="button" data-shot="0" aria-pressed="true"><small>01</small><span data-t="shot0">Главная</span><svg aria-hidden="true" class="i"><use href="#i-right"></use></svg></button>
@@ -374,7 +378,7 @@
         <details><summary><span data-t="q1">На каких устройствах работает Alter?</span><svg aria-hidden="true" class="i"><use href="#i-plus"></use></svg></summary><p data-t="a1">На устройствах с Android 8.0 (API 26) и новее с процессором ARM. Поддерживаются arm64-v8a и armeabi-v7a.</p></details>
         <details><summary><span data-t="q2">Нужен ли root?</span><svg aria-hidden="true" class="i"><use href="#i-plus"></use></svg></summary><p data-t="a2">Для установки и большинства инструментов root не нужен. Исключение — ROOT-дамп DEX для ARM64.</p></details>
         <details><summary><span data-t="q3">Как обновить приложение?</span><svg aria-hidden="true" class="i"><use href="#i-plus"></use></svg></summary><p data-t="a3">Alter проверяет наличие обновлений в самом приложении. Вы также можете скачать новую версию с этой страницы и установить её поверх текущей.</p></details>
-        <details><summary><span data-t="q4">Как перенести коллекцию Regex?</span><svg aria-hidden="true" class="i"><use href="#i-plus"></use></svg></summary><p data-t="a4">Создайте резервную копию коллекции в настройках, перенесите ZIP-архив на новое устройство и импортируйте его в Alter.</p></details>
+        <details><summary><span data-t="q4">Как перенести коллекцию Regex?</span><svg aria-hidden="true" class="i"><use href="#i-plus"></use></svg></summary><p data-t="a4">Для одной коллекции экспортируйте файл .alterpack. Чтобы перенести все карточки с историей и примерами, создайте полную резервную копию ZIP в настройках. Откройте файл на новом устройстве и импортируйте данные в Alter.</p></details>
       </div>
     </section>
     <section class="wrap sources" id="credits" aria-labelledby="credits-heading">

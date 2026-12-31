@@ -65,7 +65,7 @@ The result goes to `/storage/emulated/0/Alter/il2cpp/<package>/`:
 
 ### Limits
 
-- Supported metadata versions are v24–v31 (Unity 2017 to 2023 and early Unity 6).
+- Static mode supports metadata versions v24, v27, v29, v31, v38, v39 and v104–v108. Support for v33, v35, v110 and v111 is experimental.
 - Encrypted `global-metadata.dat` or a packed `libil2cpp.so` cannot be dumped statically. Use [Dumper injection](#dumper-injection) instead.
 
 ## Dumper injection

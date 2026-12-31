@@ -5,6 +5,27 @@
 All notable changes to Alter are documented here. This project uses date-based
 versioning (`YYYY.MM.DD`).
 
+**Alter 2026.12.31**
+
+- Dialog Studio brings together five dialog editors and includes a style gallery
+- New tool: Text converter
+- New tool: Compare texts
+- New feature: Regex Lab
+- Cards now have an actions menu
+- Duplicate cards and drag them to reorder them
+- Undo accidental card deletions
+- Move multiple cards or all visible cards to another folder at once
+- Each card now keeps up to 30 previous versions
+- Compare an earlier version of a regular expression with the current one and restore it along with its test examples
+- Sort collections from A to Z or Z to A and restore the original order
+- Share individual regex collections as .alterpack files with optional author details, a description and test examples
+- Choose which cards to import from an .alterpack file. Alter detects duplicates automatically
+- Reorder or hide sections and tools on the Home screen and reset the layout
+- Hide labels on the bottom navigation bar
+- Static IL2CPP mode now supports additional Unity 6 metadata versions: v38, v39 and v104–v108
+- Added experimental support for IL2CPP metadata versions v33, v35, v110 and v111
+- Other changes and improvements
+
 **Alter 2026.11.02 Azoth**
 
 - New tool: Rootless DEX dump — extract DEX from protected apps without root

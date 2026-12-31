@@ -1,6 +1,6 @@
 **English** · [Русский](../ru/features/alert-dialogs.md)
 
-# Alert Dialog Generator
+# Dialog Studio
 
 Generate ready-to-use **Smali** code for alert dialogs without writing it by
 hand. Pick a style, fill in a short form, preview the result, and copy the
@@ -8,8 +8,7 @@ output into your project.
 
 ## Styles
 
-Choose a style at the top of the screen. Each one has its own look, and the
-preview shows exactly what users of the target app will see.
+Dialog Studio brings together five editors. Choose a style in the gallery to open its editor and preview the dialog.
 
 ## Fields
 

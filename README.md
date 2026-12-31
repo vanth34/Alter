@@ -55,7 +55,8 @@ A dedicated workspace for the regular expressions you rely on while modding. Ins
 - **Folders:** organize your collection into named folders by purpose (remove ads, anti-analytics, safety, freemium, and so on).
 - **Syntax highlighting:** groups, classes, quantifiers and escapes are coloured, so mistakes stand out.
 - **Search that waits for you:** the search runs when you submit your query, so the list is not rebuilt on every keystroke.
-- **Portable backup and import:** export your entire collection as a `.zip` of `JSON` files and restore it on any device. Import only adds, it never deletes.
+- **Regex Lab:** test search and replacement with examples. Compare a card with any of its last 30 versions and restore that version with its examples.
+- **Sharing collections:** export individual collections as `.alterpack` files and select cards to import. A full `.zip` backup preserves version history and examples.
 
 > Unlike tools that only let you use a fixed, read-only set of pre-approved patterns, Alter lets you add your own regexes, organize them, and carry them anywhere.
 
@@ -67,14 +68,19 @@ Paste a smali fragment and get a regex that still matches after the app is rebui
 
 See [docs/features/smali-to-regex.md](docs/features/smali-to-regex.md).
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/features/dialogs-dark.svg"><img src="docs/assets/readme/features/dialogs-light.svg" height="28" align="top" alt=""></picture> Alert Dialog Generator
+### <picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/features/dialogs-dark.svg"><img src="docs/assets/readme/features/dialogs-light.svg" height="28" align="top" alt=""></picture> Dialog Studio
 
 Generate ready-to-use **Smali** code for alert dialogs straight from a form. Pick a style, fill in the title, message, buttons and link, preview it, and save: Alter builds a `classes.dex` and the one-line call to paste into your project.
 
-- **Several styles** out of the box, each with a live preview.
+- **Style gallery:** choose from five editors with live previews.
 - Built-in **tamper-protection logic**: generated dialogs verify their own state so they can't be silently bypassed by editing the app's `SharedPreferences`.
 
 See [docs/features/alert-dialogs.md](docs/features/alert-dialogs.md).
+
+### Text tools
+
+- **Text converter** encodes and decodes HEX, Base64, Unicode and URL text.
+- **Compare texts** highlights added and removed lines and changes within each line.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/features/dex-rootless-dark.svg"><img src="docs/assets/readme/features/dex-rootless-light.svg" height="28" align="top" alt=""></picture> Rootless DEX dump
 
@@ -98,6 +104,7 @@ See [docs/features/dumpers.md](docs/features/dumpers.md#root-dex-dump).
 Get `dump.cs` from Unity games, with classes, fields, offsets and method addresses.
 
 - **Static mode:** reads `libil2cpp.so` and `global-metadata.dat` from an installed game or an `.apk`, `.apks`, `.xapk` or `.apkm` file. The game does not need to run.
+- **Unity 6 metadata:** added support for v38, v39 and v104–v108. Support for v33, v35, v110 and v111 is experimental.
 - **Disassembler scripts:** ready-to-run scripts for IDA Pro, Ghidra and other popular disassemblers are saved next to `dump.cs`, so names and offsets land in your project automatically.
 
 See [docs/features/dumpers.md](docs/features/dumpers.md#il2cpp-dumper).
@@ -118,7 +125,8 @@ See [docs/features/dumpers.md](docs/features/dumpers.md#dumper-injection).
 - Material 3 with Monet dynamic colours, light and dark themes.
 - A floating bar with a Liquid Glass effect whose quality adapts to the device.
 - The interface is translated into many languages.
-- Built-in update check.
+- Reorder or hide Home screen tools and hide bottom navigation labels.
+- Built-in update check. [Changelog](CHANGELOG.md).
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/sections/install-dark.svg"><img src="docs/assets/readme/sections/install-light.svg" height="28" align="top" alt=""></picture> Installation
 

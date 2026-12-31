@@ -12,8 +12,8 @@ body:
     id: version
     attributes:
       label: Alter version
-      description: e.g. 2026.11.02 (see the app's About screen)
-      placeholder: "2026.11.02"
+      description: e.g. 2026.12.31 (see the app's About screen)
+      placeholder: "2026.12.31"
     validations:
       required: true
   - type: input

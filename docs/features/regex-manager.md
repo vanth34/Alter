@@ -31,12 +31,24 @@ you.
 - **Copy in one tap.** Copy either side of a pattern (search or replace) to the
   clipboard instantly.
 
+## Working with cards
+
+- Open a card’s actions menu to duplicate it. Drag cards to reorder them. You can undo accidental deletions.
+- Select several cards or all visible cards to move them to another folder. Sort collections from A to Z or Z to A, or restore the original order.
+- Use **Regex Lab** to test a search and replacement on your own text and save test examples.
+- Each card keeps up to 30 previous versions. Compare any saved version with the current one and restore it along with its test examples.
+
+## Sharing collections
+
+Export an individual collection as an `.alterpack` file. You can include the author, a description and test examples. Open the file in Alter and select the cards to import. Alter detects duplicates automatically.
+
 ## Backup and import
 
-Your whole collection can be exported and restored as a portable archive.
+Choose **Export regexes** in Settings. A full `.zip` backup preserves cards, version history and test examples. To restore it, choose **Import regexes**. When a conflict occurs, you can keep your version, add a copy or update the card while preserving its history.
 
-- **Format:** a `.zip` archive containing plain `JSON` files. The archive is left
-  readable so other tools can open it.
+### Format for older versions
+
+Choose **For older versions** to export a ZIP archive of JSON files without version history or test examples.
 
 Inside the archive:
 
@@ -65,15 +77,7 @@ Inside the archive:
 ]
 ```
 
-### How import works
-
-Import **merges** the backup into your current collection; nothing you already
-have is deleted. Folders are matched by name (case-insensitive), and a pattern
-whose search, replace and filter are identical to an existing one is skipped, so
-importing the same archive twice does not create duplicates.
-
-To back up or import, use **Settings → Data management → Export regexes /
-Import regexes**.
+When importing a legacy archive, Alter matches folder names without regard to case and checks cards for duplicates.
 
 ## Why it's different
 

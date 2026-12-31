@@ -7,10 +7,10 @@ get a stable, permanent download link that also powers the in-app updater.
 
 ## 1. Naming
 
-Alter uses date-based versions: `YYYY.MM.DD` plus a release name, for example `2026.11.02 Azoth`.
+Alter uses date-based versions in `YYYY.MM.DD` format. A release name can follow the date.
 
-- **Tag:** `v2026.11.02`
-- **Release title:** `Alter 2026.11.02 Azoth`
+- **Tag:** `v2026.12.31`
+- **Release title:** `Alter 2026.12.31`
 - **APK asset name:** keep it **exactly** `app-release.apk` on every release, since the
   permanent link below depends on this name never changing.
 
@@ -36,7 +36,7 @@ this URL always resolves to the newest APK:
 https://github.com/vanth34/Alter/releases/latest/download/app-release.apk
 ```
 
-Use it for the website button, Telegram, and the in-app "Download update" action.
+Use the permanent link on the website and Telegram. In `update.json`, use the APK URL for the specific tag so the file matches the release checksum.
 
 ## 4. In-app update check
 
@@ -49,11 +49,11 @@ https://raw.githubusercontent.com/vanth34/Alter/main/update.json
 
 ```json
 {
-  "versionCode": 2026110216,
-  "versionName": "2026.11.02 Azoth",
-  "apkUrl": "https://github.com/vanth34/Alter/releases/latest/download/app-release.apk",
-  "sha256": "",
-  "changelog": ["Each string is one line in the update dialog"]
+  "versionCode": 2026123121,
+  "versionName": "2026.12.31",
+  "apkUrl": "https://github.com/vanth34/Alter/releases/download/v2026.12.31/app-release.apk",
+  "sha256": "dae8441513ed022c30e556114c6f6aefa8e39f04c25619779d963e43f074d565",
+  "changelog": ["New tool: Text converter", "New tool: Compare texts"]
 }
 ```
 

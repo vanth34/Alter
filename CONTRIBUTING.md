@@ -21,7 +21,7 @@ describe the problem you're trying to solve, not just the solution.
 
 ### Share regex collections & dialog templates
 Alter is more useful with good building blocks. You're welcome to share regex
-collections (exported `.zip` backups) or dialog setups with the community via
+collections (as `.alterpack` files) or dialog setups with the community via
 the [project channel](https://t.me/AlterProject).
 
 ### Improve the documentation
